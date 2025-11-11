@@ -1,0 +1,3 @@
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+# If you prefer contrib build (contains extra modules), use opencv-contrib-python==4.11.0.86 instead of opencv-python
